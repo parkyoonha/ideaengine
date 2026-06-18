@@ -1,0 +1,35 @@
+{
+    "name": "아이디어 조합 엔진",
+    "short_name": "조합 엔진",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0B0B10",
+    "theme_color": "#9F7AEA",
+    "description": "서로 다른 산업을 충돌시켜 생각하지 못한 연결을 만드는 아이디어 조합 엔진",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
